@@ -130,8 +130,12 @@ In International Symposium on Formal Methods (FM), 2014.
 
 # Journal Publications
 
+**ShadowPay: Uncovering Transaction-Level Money Laundering in the Mobile Underground Economy** <br/>
+Yilin Li, Chaoshun Zuo, Qinsheng Hou, Pengcheng Ren, Xiaofeng Liu, Shanqing Guo, Jianliang Wu, Haixin Duan, and Qingchuan Zhao.
+IEEE Transactions on Information Forensics and Security (2026), doi: 10.1109/TIFS.2026.3763635.
+
 **Securing Bluetooth Across Layers: A Systematic Review of Protection Strategies** <br/>
-Jianliang Wu, Ruoyu Wu, Dongyan Xu, Dave (Jing) Tian, and Antonio Bianchi. 2025.
+Jianliang Wu, Ruoyu Wu, Dongyan Xu, Dave (Jing) Tian, and Antonio Bianchi.
 GetMobile: Mobile Comp. and Comm. 29, 1 (2025), 5–8.
 [[BibTex]]()[[PDF]]()
 

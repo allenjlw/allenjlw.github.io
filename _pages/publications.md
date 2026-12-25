@@ -6,6 +6,10 @@ author_profile: true
 ---
 
 # Conference Papers
+**Your Mailbox Is Mine: Prompt Injection Attacks Against Real-World LLM Email Agents**<br/>
+Jiangrong Wu, Yuhong Nan, Jianliang Wu, Zitong Yao, Zesheng Shi, Min Yang, Zibin Zheng.
+In Proceedings of the Network and Distributed System Security Symposium (NDSS), 2027.
+
 **Mini-Programs, Mega-Problems: Unveiling OAuth-based Authentication Misuses in Mini-Programs via Dynamic Analysis**<br/>
 Zidong Zhang, Zhentao Xie, Lingyun Ying, Qinsheng Hou, Yacong Gu, Wenrui Diao, Jianliang Wu.
 In Proceedings of the ACM SIGSAC Conference on Computer and Communications Security (CCS), 2026.
@@ -23,7 +27,7 @@ In Proceedings of the USENIX Workshop on Offensive Technologies (WOOT), 2026.
 
 **ProtocolGuard: Detecting Protocol Non-compliance Bugs via LLM-guided Static Analysis and Dynamic Verification**<br/>
 Xiangpu Song, Longjia Pei, Jianliang Wu, Yingpei Zeng, Gaoshuo He, Chaoshun Zuo, Xiaofeng Liu, Qingchuan Zhao, Shanqing Guo.
-In Proceedings of the Network and Distributed System Security (NDSS) Symposium, 2026.
+In Proceedings of the Network and Distributed System Security Symposium (NDSS), 2026.
 [[BibTex]]()[[PDF]](https://www.ndss-symposium.org/wp-content/uploads/2026-f521-paper.pdf)<br/>
 
 **Formalization, Implementation, and Verification of the Bluetooth L2CAP State Machine** <br/>

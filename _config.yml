@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Jianliang Wu / Homepage"
 title_separator          : "-"
 name                     : &name "Jianliang Wu"
-description              : &description "Assistant Professor @ Simon Fraser University"
+description              : &description "Professor @ Shandong University"
 url                      : https://allenjlw.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "allenjlw/allenjlw.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Jianliang Wu (武建亮)"
   avatar           : "profile.jpg"
-  bio              : "Assistant Professor @ Simon Fraser University"
-  location         : "Vancouver, CA"
+  bio              : "Professor @ Shandong University"
+  location         : "Qingdao, Shandong"
   employer         :
   #pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "http://scholar.google.com/citations?hl=en&user=Qepf8EMAAAAJ"
-  email            : "wujl@sfu.ca"
+  email            : "wujl@sfu.ca/jianliangwu@sdu.edu.cn"
   #researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
